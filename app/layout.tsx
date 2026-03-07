@@ -3,6 +3,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { MobileBar } from "@/components/MobileBar";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.lajoleeaesthetic.com"),
@@ -40,6 +41,7 @@ export default function RootLayout({
         <main>{children}</main>
         <SiteFooter />
         <MobileBar />
+        <SpeedInsights />
       </body>
     </html>
   );
